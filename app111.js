@@ -9,13 +9,19 @@ let level=0;
 let h2=document.querySelector("h2");
 let score = document.querySelector(".score h3");
 
-document.addEventListener("keydown", function(){
-    if(started==false){
+function startGame() {
+    if (started == false) {
         console.log("Game is Started");
-        started=true;
+        started = true;
         levelup();
     }
-});
+}
+
+// PC / Laptop support
+document.addEventListener("keydown", startGame);
+
+// Mobile support
+document.addEventListener("touchstart", startGame);
 
 function gameflash(btn){
     btn.classList.add("flash");
@@ -84,4 +90,5 @@ function reset(){
     userseq=[];
     level=0;
     score.innerText = 0;
+    h2.innerText = "Press any key to start the game";
 };
