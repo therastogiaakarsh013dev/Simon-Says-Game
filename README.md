@@ -27,6 +27,7 @@ The game challenges players to remember and repeat an increasingly longer sequen
 1. Start the game.
 2. Watch the color sequence carefully.
 3. Repeat the sequence by clicking the corresponding color buttons.
+
 4. Each successful round increases the level.
 5. Try to achieve your highest score!
 
@@ -50,5 +51,16 @@ Through this project, I practiced:
 - Browser Local Storage
 
 ---
+
+## 📸 Screenshots
+
+### 🎮 Game Starting Screen
+![Game Start](01-game-start.png)
+
+### 🚀 Gameplay in Action
+![Gameplay](02-gameplay.png)
+
+### ❌ Game Over Screen
+![Game Over](03-game-over.png)
 
 *Built as a hands-on project to strengthen my JavaScript and frontend development skills.*
