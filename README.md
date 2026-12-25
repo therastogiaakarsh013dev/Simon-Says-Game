@@ -11,7 +11,7 @@ The game challenges players to remember and repeat an increasingly longer sequen
 
 - Random color sequence generation
 - Interactive user input and sequence validation
-- Progressive difficulty with increasing levels
+- Progressive difficulty with incresing levels
 - Dynamic DOM manipulation
 - Asynchronous game sequence handling
 - High-score tracking using Local Storage
