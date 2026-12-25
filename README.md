@@ -1,5 +1,8 @@
 # 🎮 Simon Says Game
 
+🚀 **Live Demo:** [Play Simon Says Game](https://therastogiaakarsh013dev.github.io/Simon-Says-Game/)
+
+
 An interactive memory-based game developed using **HTML5, CSS3, and JavaScript**.
 
 The game challenges players to remember and repeat an increasingly longer sequence of colors. It focuses on interactive gameplay, dynamic UI updates, and JavaScript-based game logic.
