@@ -128,3 +128,9 @@ h2 {
     background-color: #ffffff !important;
     box-shadow: 0px 0px 25px white;
 }
+
+.device-note {
+    font-size: 14px;
+    color: #888;
+    margin-top: 5px;
+}
